@@ -63,7 +63,7 @@ The development process explored two approaches to character navigation:
 1. NavMesh-based navigation for AI pathfinding and obstacle avoidance.
 2. Transform-based waypoint navigation for predefined pedestrian patrol routes.
 
-The recovered patrol scripts use vector-based movement and quaternion-based rotation to control character behavior.
+The waypoint-based navigation approach used vector-based movement and quaternion-based rotation interpolation to control pedestrian movement and orientation.
 
 These approaches were explored to create realistic moving obstacles within the wheelchair simulation.
 
@@ -99,15 +99,16 @@ The prototype was developed for educational purposes and is not presented as a c
 
 ## Repository Status
 
-This repository serves as a personal engineering portfolio case study documenting my contributions to the collaborative project.
+## Repository Status
 
-Original source code, gameplay recordings, and project assets are not currently distributed here pending confirmation of publication permissions.
+This repository serves as a personal engineering portfolio case study documenting my contributions to a collaborative senior design project.
+Source code and original project assets are not publicly distributed. 
 
 ## Acknowledgments
 
+- Sunshine Communities, Inc. – Community Project Partner
+- Senior Design Project Team
 - University of Toledo, College of Engineering
-- Sunshine Communities, Inc.
-- Project Team
 
 ## Author
 
