@@ -110,7 +110,7 @@ Source code and original project assets are not publicly distributed.
 - Senior Design Project Team
 - University of Toledo, College of Engineering
 
-## Author
+## Case Study Author
 
 **Simran Shekhar**
 
